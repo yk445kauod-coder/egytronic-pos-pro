@@ -6,6 +6,7 @@ $lang["suppliers_cannot_be_deleted"] = "";
 $lang["suppliers_company_name"] = "";
 $lang["suppliers_company_name_required"] = "";
 $lang["suppliers_confirm_delete"] = "";
+$lang["suppliers_confirm_restore"] = "";
 $lang["suppliers_error_adding_updating"] = "";
 $lang["suppliers_new"] = "";
 $lang["suppliers_none_selected"] = "";

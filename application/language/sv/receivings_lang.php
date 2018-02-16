@@ -36,6 +36,7 @@ $lang["receivings_requisition"] = "";
 $lang["receivings_return"] = "";
 $lang["receivings_select_supplier"] = "";
 $lang["receivings_start_typing_supplier_name"] = "";
+$lang["receivings_stock"] = "";
 $lang["receivings_stock_destination"] = "";
 $lang["receivings_stock_locaiton"] = "";
 $lang["receivings_stock_source"] = "";

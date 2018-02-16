@@ -4,6 +4,7 @@ $lang["item_kits_add_item"] = "";
 $lang["item_kits_all"] = "";
 $lang["item_kits_cannot_be_deleted"] = "";
 $lang["item_kits_confirm_delete"] = "";
+$lang["item_kits_confirm_restore"] = "";
 $lang["item_kits_description"] = "";
 $lang["item_kits_discount_percent"] = "";
 $lang["item_kits_error_adding_updating"] = "";
