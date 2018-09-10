@@ -1,6 +1,10 @@
 <?php 
 
+$lang["module_attributes"] = "";
+$lang["module_attributes_desc"] = "";
 $lang["module_both"] = "";
+$lang["module_cashups"] = "";
+$lang["module_cashups_desc"] = "";
 $lang["module_config"] = "";
 $lang["module_config_desc"] = "";
 $lang["module_customers"] = "";
