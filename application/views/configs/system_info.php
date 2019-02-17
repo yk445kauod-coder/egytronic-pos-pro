@@ -17,8 +17,7 @@
 				echo "INTL: ", extension_loaded('intl') ? 'Enabled &#x2713' : 'MISSING &#x2717', '<br>';
 				echo "OpenSSL: ", extension_loaded('openssl') ? 'Enabled &#x2713' : 'MISSING &#x2717', '<br>';
 				echo "MBString: ", extension_loaded('mbstring') ? 'Enabled &#x2713' : 'MISSING &#x2717', '<br>';
-				echo "Curl: ", extension_loaded('curl') ? 'Enabled &#x2713' : 'MISSING &#x2717', '<br>';
-			
+				echo "Curl: ", extension_loaded('curl') ? 'Enabled &#x2713' : 'MISSING &#x2717', '<br>';		
 			?>	
 			</td>
 		</tr>
@@ -44,7 +43,6 @@
 				<?php echo $_SERVER['SERVER_SOFTWARE']; ?><br>
 				PHP Version: 
 				<?php echo PHP_VERSION; ?> <br>
-				Apache Version: <br>
 				Server Port: 
 				<?php echo $_SERVER['SERVER_PORT']; ?><br>
 				DB Version: 
@@ -59,6 +57,8 @@
 					$uploads = '../public/uploads/'; 
 					$images = '../public/uploads/item_pics/'; 
 					$import = '../import_items.csv';
+					$importcustomers = '../import_customers.csv';
+					
 					if (is_writable($logs)) {
 						echo 'Writable &#x2713';
 					} else {
@@ -84,15 +84,28 @@
 				import_items.csv: 
 				<?php 
 					if (is_writable($import)) {
-						echo 'Writable &#x2713 ';
+						echo 'Writable &#x2717';
 					} else {
-						echo 'NOT Writable &#x2717 ';
+						echo 'NOT Writable/Read Only &#x2713';
+					} 
+				?><br>
+				import_customers.csv: 
+				<?php 
+					if (is_writable($importcustomers)) {
+						echo 'Writable &#x2717 <br>';
+					} else {
+						echo 'NOT Writable/Read Only &#x2713 <br>';
 					} 
 				chmod("../.htaccess",0644);
 				chmod("../application/.htaccess",0644);
-				chmod("../public/.htaccess",0644); echo '<br>';
-				echo ".htaccess permissions were reset to 644";
-				?>
+				chmod("../public/.htaccess",0644); 
+				chmod("../import_items.csv",0444);
+				chmod("../import_customers.csv",0444); 
+				echo "<br>";
+				echo ".htaccess permissions were reset to 0644 <br>"; 
+				echo "CSV permissions were reset to 0444"; 
+				?><br>
+				<a href="https://github.com/opensourcepos/opensourcepos/issues/new" target="_blank"> Report An issue </a>
 			</td>
 	</table>
 </div>
