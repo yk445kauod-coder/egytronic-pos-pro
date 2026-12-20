@@ -1,3 +1,18 @@
+# Egytronic POS Pro
+
+> **Egytronic deployment fork of [Open Source POS](https://github.com/opensourcepos/opensourcepos)**
+> (upstream: `jekkos/opensourcepos`, MIT licensed — all upstream copyright and attribution
+> is retained below).
+>
+> This fork adds: a production Docker Compose stack with a MariaDB healthcheck, Caddy with
+> automatic HTTPS and security headers, a one-command deploy script, and a bilingual
+> (AR/EN) landing page.
+>
+> **Configuration:** copy `docker/.env.example` to `docker/.env` and fill in your own
+> database passwords. `docker/.env` is git-ignored and must never be committed.
+
+---
+
 [![Build Status](https://travis-ci.com/opensourcepos/opensourcepos.svg?branch=master)](https://travis-ci.org/opensourcepos/opensourcepos)
 [![Join the chat at https://gitter.im/opensourcepos](https://badges.gitter.im/jekkos/opensourcepos.svg)](https://gitter.im/opensourcepos?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![GitHub version](https://badge.fury.io/gh/jekkos%2Fopensourcepos.svg)](https://badge.fury.io/gh/jekkos%2Fopensourcepos)
